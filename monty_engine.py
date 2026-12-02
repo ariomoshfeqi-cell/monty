@@ -1,4 +1,6 @@
-
+# Monty Programming Language
+# Created by Ario Moshfeghi
+# Copyright (c) 2026 Ario Moshfeghi
 import ast
 import io
 import operator
