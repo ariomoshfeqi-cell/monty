@@ -1,3 +1,6 @@
+# Monty Programming Language
+# Created by Ario Moshfeghi
+# Copyright (c) 2026 Ario Moshfeghi
 # Monty Playground — Web Builder Upgrade
 if you want to open Monty online visit: https://ariomoshfeqi-cell.github.io/monty/
 
