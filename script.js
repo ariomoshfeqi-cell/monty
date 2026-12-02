@@ -1,3 +1,6 @@
+// Monty Programming Language
+//Created by Ario Moshfeghi
+// Copyright (c) 2026 Ario Moshfeghi
 const codeEditor = document.getElementById("code");
 const output = document.getElementById("output");
 const preview = document.getElementById("websitePreview");
